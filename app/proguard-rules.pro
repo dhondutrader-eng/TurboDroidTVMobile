@@ -1,0 +1,7 @@
+-keep class com.turbodroid.tv.BootReceiver { *; }
+-keep class com.turbodroid.tv.TurboDeviceAdminReceiver { *; }
+-keep class com.turbodroid.tv.ProcessGuardService { *; }
+-keep class com.turbodroid.tv.GuardAccessibilityService { *; }
+-keep class com.turbodroid.tv.MainActivity { *; }
+-keep class com.turbodroid.tv.AppManagerActivity { *; }
+-keep class com.turbodroid.tv.WhitelistActivity { *; }

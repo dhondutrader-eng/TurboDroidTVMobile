@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TurboDroid(TV Mobile)</string>
+    <string name="title_app_manager">Apps &amp; Bloatware</string>
+    <string name="title_whitelist">Protected Apps</string>
+    <string name="device_admin_desc">Allows TurboDroid(TV Mobile) to silently freeze/hide bloatware and enforce background limits when activated as Device Owner.</string>
+    <string name="accessibility_desc">Keeps TurboDroid(TV Mobile) active on boot and monitors the foreground app so it is never killed.</string>
+</resources>
