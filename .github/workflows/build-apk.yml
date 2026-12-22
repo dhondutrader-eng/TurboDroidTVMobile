@@ -55,4 +55,3 @@ jobs:
           name: TurboDroid-TV-Mobile-API21-APK
           path: ${{ steps.locate.outputs.dir }}/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
-
